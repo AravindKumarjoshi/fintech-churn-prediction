@@ -1,0 +1,92 @@
+{
+  "best_model_name": "Logistic Regression",
+  "selected_threshold": 0.81,
+  "f1_optimal_threshold": 0.7,
+  "medium_risk_threshold": 0.41,
+  "high_risk_threshold": 0.81,
+  "train_rows": 64000,
+  "validation_rows": 16000,
+  "test_rows": 20000,
+  "feature_importance_top20": [
+    {
+      "feature": "account_tenure_months",
+      "importance": 0.151811
+    },
+    {
+      "feature": "days_since_last_login",
+      "importance": 0.091842
+    },
+    {
+      "feature": "friction_index",
+      "importance": 0.063974
+    },
+    {
+      "feature": "failed_payments_6m",
+      "importance": 0.05388
+    },
+    {
+      "feature": "log_annual_income",
+      "importance": 0.052031
+    },
+    {
+      "feature": "auto_save_enabled",
+      "importance": 0.044172
+    },
+    {
+      "feature": "support_tickets_6m",
+      "importance": 0.043517
+    },
+    {
+      "feature": "risk_segment_Medium",
+      "importance": 0.039779
+    },
+    {
+      "feature": "risk_segment_Low",
+      "importance": 0.035257
+    },
+    {
+      "feature": "risk_segment_High",
+      "importance": 0.03412
+    },
+    {
+      "feature": "app_plan_Premium",
+      "importance": 0.033305
+    },
+    {
+      "feature": "annual_income_inr",
+      "importance": 0.023732
+    },
+    {
+      "feature": "region_Metro",
+      "importance": 0.022121
+    },
+    {
+      "feature": "monthly_spend_inr",
+      "importance": 0.02143
+    },
+    {
+      "feature": "savings_commitment_score",
+      "importance": 0.021276
+    },
+    {
+      "feature": "region_Tier 2",
+      "importance": 0.021082
+    },
+    {
+      "feature": "spend_per_transaction",
+      "importance": 0.020706
+    },
+    {
+      "feature": "log_average_balance",
+      "importance": 0.020668
+    },
+    {
+      "feature": "log_days_since_last_login",
+      "importance": 0.018829
+    },
+    {
+      "feature": "employment_missing_flag",
+      "importance": 0.017561
+    }
+  ]
+}

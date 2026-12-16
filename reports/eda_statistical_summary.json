@@ -1,0 +1,519 @@
+{
+  "dataset_overview": {
+    "rows": 100000,
+    "raw_columns": 17,
+    "cleaned_columns": 42,
+    "raw_memory_mb": 16.06,
+    "overall_churn_count": 5000,
+    "overall_retained_count": 95000,
+    "overall_churn_rate_pct": 5.0
+  },
+  "data_quality_audit": {
+    "raw_rows": 100000,
+    "raw_cols": 17,
+    "exact_duplicates_removed": 0,
+    "duplicate_ids_removed": 0,
+    "invalid_age_count": 150,
+    "login_sentinel_count": 50,
+    "spend_without_txn_count": 87,
+    "missing_counts": {
+      "age": 0,
+      "region": 0,
+      "employment_type": 2540,
+      "annual_income_inr": 4555,
+      "account_tenure_months": 0,
+      "app_plan": 1209,
+      "risk_segment": 0,
+      "monthly_transactions": 0,
+      "monthly_spend_inr": 3503,
+      "average_balance_inr": 4045,
+      "failed_payments_6m": 2063,
+      "support_tickets_6m": 0,
+      "days_since_last_login": 2386,
+      "has_savings_goal": 0,
+      "auto_save_enabled": 0
+    },
+    "iqr_outlier_summary": {
+      "age": {
+        "q1": 29.0,
+        "q3": 43.0,
+        "iqr": 14.0,
+        "lower_bound_1_5": 8.0,
+        "upper_bound_1_5": 64.0,
+        "upper_bound_3_0": 85.0,
+        "outliers_below": 43,
+        "outliers_above": 582,
+        "total_iqr_outliers": 625,
+        "outlier_pct": 0.62,
+        "extreme_outliers_above_3iqr": 107
+      },
+      "annual_income_inr": {
+        "q1": 35929.0,
+        "q3": 75438.0,
+        "iqr": 39509.0,
+        "lower_bound_1_5": -23334.5,
+        "upper_bound_1_5": 134701.5,
+        "upper_bound_3_0": 193965.0,
+        "outliers_below": 0,
+        "outliers_above": 4022,
+        "total_iqr_outliers": 4022,
+        "outlier_pct": 4.21,
+        "extreme_outliers_above_3iqr": 907
+      },
+      "account_tenure_months": {
+        "q1": 18.0,
+        "q3": 54.0,
+        "iqr": 36.0,
+        "lower_bound_1_5": -36.0,
+        "upper_bound_1_5": 108.0,
+        "upper_bound_3_0": 162.0,
+        "outliers_below": 0,
+        "outliers_above": 0,
+        "total_iqr_outliers": 0,
+        "outlier_pct": 0.0,
+        "extreme_outliers_above_3iqr": 0
+      },
+      "monthly_transactions": {
+        "q1": 6.0,
+        "q3": 10.0,
+        "iqr": 4.0,
+        "lower_bound_1_5": 0.0,
+        "upper_bound_1_5": 16.0,
+        "upper_bound_3_0": 22.0,
+        "outliers_below": 0,
+        "outliers_above": 1110,
+        "total_iqr_outliers": 1110,
+        "outlier_pct": 1.11,
+        "extreme_outliers_above_3iqr": 20
+      },
+      "monthly_spend_inr": {
+        "q1": 517.55,
+        "q3": 1001.94,
+        "iqr": 484.39,
+        "lower_bound_1_5": -209.04,
+        "upper_bound_1_5": 1728.53,
+        "upper_bound_3_0": 2455.11,
+        "outliers_below": 0,
+        "outliers_above": 2439,
+        "total_iqr_outliers": 2439,
+        "outlier_pct": 2.53,
+        "extreme_outliers_above_3iqr": 230
+      },
+      "average_balance_inr": {
+        "q1": 5173.91,
+        "q3": 10899.17,
+        "iqr": 5725.26,
+        "lower_bound_1_5": -3413.97,
+        "upper_bound_1_5": 19487.05,
+        "upper_bound_3_0": 28074.93,
+        "outliers_below": 0,
+        "outliers_above": 5762,
+        "total_iqr_outliers": 5762,
+        "outlier_pct": 6.0,
+        "extreme_outliers_above_3iqr": 2086
+      },
+      "failed_payments_6m": {
+        "q1": 0.0,
+        "q3": 1.0,
+        "iqr": 1.0,
+        "lower_bound_1_5": -1.5,
+        "upper_bound_1_5": 2.5,
+        "upper_bound_3_0": 4.0,
+        "outliers_below": 0,
+        "outliers_above": 1854,
+        "total_iqr_outliers": 1854,
+        "outlier_pct": 1.89,
+        "extreme_outliers_above_3iqr": 88
+      },
+      "support_tickets_6m": {
+        "q1": 0.0,
+        "q3": 1.0,
+        "iqr": 1.0,
+        "lower_bound_1_5": -1.5,
+        "upper_bound_1_5": 2.5,
+        "upper_bound_3_0": 4.0,
+        "outliers_below": 0,
+        "outliers_above": 3043,
+        "total_iqr_outliers": 3043,
+        "outlier_pct": 3.04,
+        "extreme_outliers_above_3iqr": 193
+      },
+      "days_since_last_login": {
+        "q1": 6.0,
+        "q3": 15.0,
+        "iqr": 9.0,
+        "lower_bound_1_5": -7.5,
+        "upper_bound_1_5": 28.5,
+        "upper_bound_3_0": 42.0,
+        "outliers_below": 0,
+        "outliers_above": 2934,
+        "total_iqr_outliers": 2934,
+        "outlier_pct": 3.01,
+        "extreme_outliers_above_3iqr": 285
+      }
+    }
+  },
+  "imputation_benchmark": {
+    "numeric": {
+      "annual_income_inr": {
+        "masked_count": 1134,
+        "median_rmse": 34552.9,
+        "mice_rmse": 31517.55,
+        "rmse_improvement_pct": 8.78,
+        "median_mae": 24607.63,
+        "mice_mae": 22485.9,
+        "mae_improvement_pct": 8.62
+      },
+      "monthly_spend_inr": {
+        "masked_count": 1091,
+        "median_rmse": 383.3,
+        "mice_rmse": 302.39,
+        "rmse_improvement_pct": 21.11,
+        "median_mae": 284.17,
+        "mice_mae": 225.54,
+        "mae_improvement_pct": 20.63
+      },
+      "average_balance_inr": {
+        "masked_count": 1134,
+        "median_rmse": 6095.78,
+        "mice_rmse": 5526.1,
+        "rmse_improvement_pct": 9.35,
+        "median_mae": 3801.74,
+        "mice_mae": 3243.67,
+        "mae_improvement_pct": 14.68
+      },
+      "failed_payments_6m": {
+        "masked_count": 1095,
+        "median_rmse": 0.83,
+        "mice_rmse": 0.72,
+        "rmse_improvement_pct": 14.2,
+        "median_mae": 0.42,
+        "mice_mae": 0.44,
+        "mae_improvement_pct": -6.33
+      },
+      "days_since_last_login": {
+        "masked_count": 1141,
+        "median_rmse": 8.08,
+        "mice_rmse": 7.79,
+        "rmse_improvement_pct": 3.54,
+        "median_mae": 5.8,
+        "mice_mae": 5.96,
+        "mae_improvement_pct": -2.75
+      }
+    },
+    "categorical": {
+      "app_plan": {
+        "masked_count": 1171,
+        "mode_accuracy": 0.5235,
+        "classifier_accuracy": 0.573,
+        "accuracy_gain_pp": 4.95
+      }
+    }
+  },
+  "statistical_tests": {
+    "categorical_tests": [
+      {
+        "feature": "region",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 4.668,
+        "dof": 3,
+        "p_value": 0.19781,
+        "significant_alpha_0_05": false,
+        "cramers_v": 0.0041,
+        "group_churn_pct": {
+          "Metro": 4.89,
+          "Rural": 5.39,
+          "Tier 1": 4.98,
+          "Tier 2": 4.98
+        }
+      },
+      {
+        "feature": "employment_type",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 13.05,
+        "dof": 5,
+        "p_value": 0.02291,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.009,
+        "group_churn_pct": {
+          "Gig/Contract": 5.12,
+          "Salaried": 4.93,
+          "Self-employed": 5.14,
+          "Student": 5.03,
+          "Undisclosed": 3.62,
+          "Unemployed": 5.27
+        }
+      },
+      {
+        "feature": "app_plan",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 23.316,
+        "dof": 2,
+        "p_value": 8.6504e-06,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.0146,
+        "group_churn_pct": {
+          "Basic": 5.17,
+          "Plus": 5.05,
+          "Premium": 4.16
+        }
+      },
+      {
+        "feature": "risk_segment",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 1722.839,
+        "dof": 2,
+        "p_value": 0.0,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.1312,
+        "group_churn_pct": {
+          "High": 12.34,
+          "Low": 3.51,
+          "Medium": 4.4
+        }
+      },
+      {
+        "feature": "has_savings_goal",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 35.505,
+        "dof": 1,
+        "p_value": 2.5443e-09,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.0186,
+        "group_churn_pct": {
+          "0": 5.35,
+          "1": 4.52
+        }
+      },
+      {
+        "feature": "auto_save_enabled",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 169.095,
+        "dof": 1,
+        "p_value": 1.1662e-38,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.041,
+        "group_churn_pct": {
+          "0": 5.67,
+          "1": 3.8
+        }
+      },
+      {
+        "feature": "employment_missing_flag",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 10.122,
+        "dof": 1,
+        "p_value": 0.0014648,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.0096,
+        "group_churn_pct": {
+          "0": 5.04,
+          "1": 3.62
+        }
+      },
+      {
+        "feature": "early_tenure_flag",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 333.485,
+        "dof": 1,
+        "p_value": 1.6736e-74,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.0577,
+        "group_churn_pct": {
+          "0": 4.62,
+          "1": 9.17
+        }
+      },
+      {
+        "feature": "has_any_friction",
+        "test": "Chi-Square Independence",
+        "chi2_stat": 795.763,
+        "dof": 1,
+        "p_value": 4.5009e-175,
+        "significant_alpha_0_05": true,
+        "cramers_v": 0.0891,
+        "group_churn_pct": {
+          "0": 2.8,
+          "1": 6.72
+        }
+      }
+    ],
+    "numeric_tests": [
+      {
+        "feature": "age",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 36.084,
+        "retained_mean": 36.254,
+        "churned_median": 36.0,
+        "retained_median": 36.0,
+        "mann_whitney_u": 235735202.5,
+        "mann_whitney_p": 0.37484,
+        "welch_t_stat": -1.135,
+        "welch_p": 0.25639,
+        "significant_alpha_0_05": false,
+        "rank_biserial_effect": 0.0074
+      },
+      {
+        "feature": "annual_income_inr",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 59311.309,
+        "retained_mean": 60256.197,
+        "churned_median": 51461.5,
+        "retained_median": 52096.0,
+        "mann_whitney_u": 233291748.5,
+        "mann_whitney_p": 0.034416,
+        "welch_t_stat": -1.902,
+        "welch_p": 0.057215,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": 0.0177
+      },
+      {
+        "feature": "account_tenure_months",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 27.412,
+        "retained_mean": 36.937,
+        "churned_median": 24.0,
+        "retained_median": 37.0,
+        "mann_whitney_u": 174605440.0,
+        "mann_whitney_p": 2.2784e-219,
+        "welch_t_stat": -33.605,
+        "welch_p": 9.681e-226,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": 0.2648
+      },
+      {
+        "feature": "monthly_transactions",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 7.249,
+        "retained_mean": 7.809,
+        "churned_median": 7.0,
+        "retained_median": 7.0,
+        "mann_whitney_u": 213281000.5,
+        "mann_whitney_p": 2.0404e-34,
+        "welch_t_stat": -12.296,
+        "welch_p": 2.6529e-34,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": 0.102
+      },
+      {
+        "feature": "monthly_spend_inr",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 760.631,
+        "retained_mean": 797.101,
+        "churned_median": 676.04,
+        "retained_median": 707.245,
+        "mann_whitney_u": 224253706.5,
+        "mann_whitney_p": 2.778e-11,
+        "welch_t_stat": -6.91,
+        "welch_p": 5.4004e-12,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": 0.0558
+      },
+      {
+        "feature": "average_balance_inr",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 8917.617,
+        "retained_mean": 9096.216,
+        "churned_median": 7370.83,
+        "retained_median": 7456.52,
+        "mann_whitney_u": 234397025.5,
+        "mann_whitney_p": 0.11885,
+        "welch_t_stat": -2.029,
+        "welch_p": 0.042512,
+        "significant_alpha_0_05": false,
+        "rank_biserial_effect": 0.0131
+      },
+      {
+        "feature": "failed_payments_6m",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 0.884,
+        "retained_mean": 0.361,
+        "churned_median": 1.0,
+        "retained_median": 0.0,
+        "mann_whitney_u": 302030587.5,
+        "mann_whitney_p": 0.0,
+        "welch_t_stat": 33.026,
+        "welch_p": 2.8114e-217,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": -0.2717
+      },
+      {
+        "feature": "support_tickets_6m",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 0.989,
+        "retained_mean": 0.548,
+        "churned_median": 1.0,
+        "retained_median": 0.0,
+        "mann_whitney_u": 288858625.0,
+        "mann_whitney_p": 2.9967e-190,
+        "welch_t_stat": 26.941,
+        "welch_p": 7.3398e-150,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": -0.2162
+      },
+      {
+        "feature": "days_since_last_login",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 12.936,
+        "retained_mean": 10.872,
+        "churned_median": 11.0,
+        "retained_median": 10.0,
+        "mann_whitney_u": 269039198.5,
+        "mann_whitney_p": 9.7022e-57,
+        "welch_t_stat": 16.339,
+        "welch_p": 1.3236e-58,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": -0.1328
+      },
+      {
+        "feature": "engagement_score",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 0.803,
+        "retained_mean": 0.983,
+        "churned_median": 0.571,
+        "retained_median": 0.714,
+        "mann_whitney_u": 198078240.0,
+        "mann_whitney_p": 2.0826e-87,
+        "welch_t_stat": -14.991,
+        "welch_p": 7.4526e-50,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": 0.166
+      },
+      {
+        "feature": "friction_index",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 2.756,
+        "retained_mean": 1.269,
+        "churned_median": 2.0,
+        "retained_median": 1.0,
+        "mann_whitney_u": 317601773.0,
+        "mann_whitney_p": 0.0,
+        "welch_t_stat": 37.893,
+        "welch_p": 1.3413e-277,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": -0.3373
+      },
+      {
+        "feature": "savings_commitment_score",
+        "test": "Mann-Whitney U & Welch t-test",
+        "churned_mean": 0.655,
+        "retained_mean": 0.788,
+        "churned_median": 0.0,
+        "retained_median": 1.0,
+        "mann_whitney_u": 217008220.0,
+        "mann_whitney_p": 1.3141e-28,
+        "welch_t_stat": -11.995,
+        "welch_p": 9.4756e-33,
+        "significant_alpha_0_05": true,
+        "rank_biserial_effect": 0.0863
+      }
+    ]
+  },
+  "generated_figures": [
+    "C:\\Users\\krrad\\Music\\AIMLguvi\\FinTech Savings Account Dormancy and Customer\\fintech-churn-prediction\\reports\\figures\\01_target_and_missingness.png",
+    "C:\\Users\\krrad\\Music\\AIMLguvi\\FinTech Savings Account Dormancy and Customer\\fintech-churn-prediction\\reports\\figures\\02_categorical_churn_drivers.png",
+    "C:\\Users\\krrad\\Music\\AIMLguvi\\FinTech Savings Account Dormancy and Customer\\fintech-churn-prediction\\reports\\figures\\03_behavioral_churn_gradients.png",
+    "C:\\Users\\krrad\\Music\\AIMLguvi\\FinTech Savings Account Dormancy and Customer\\fintech-churn-prediction\\reports\\figures\\04_correlation_heatmap.png",
+    "C:\\Users\\krrad\\Music\\AIMLguvi\\FinTech Savings Account Dormancy and Customer\\fintech-churn-prediction\\reports\\figures\\05_financial_distributions_by_churn.png"
+  ]
+}
